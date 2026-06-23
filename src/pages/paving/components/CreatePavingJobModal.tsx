@@ -8,7 +8,7 @@ export type ForemanOption = {
   name: string;
 };
 
-type CreatePavingJobModalProps = {
+type  CreatePavingJobModalProps = {
   open: boolean;
   projects: ProjectLite[];
   projectId: string;
